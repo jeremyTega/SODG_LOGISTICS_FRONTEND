@@ -162,18 +162,18 @@ export default function AdminDashboard() {
 
         {/* Admin Tabs */}
         <Tabs defaultValue="view" className="w-full">
-          <TabsList className="grid w-full grid-cols-3 mb-8">
-            <TabsTrigger value="view" className="flex items-center gap-2">
+          <TabsList className="grid w-full gap-1 grid-cols-3 mb-8">
+            <TabsTrigger value="view" className="items-center gap-2">
               <Eye className="h-4 w-4" />
-              View Packages
+              View <span className="hidden md:block" >Package</span>
             </TabsTrigger>
-            <TabsTrigger value="create" className="flex items-center gap-2">
+            <TabsTrigger value="create" className="items-center gap-2">
               <Plus className="h-4 w-4" />
-              Create Package
+              Create <span className="hidden md:block" >Package</span>
             </TabsTrigger>
-            <TabsTrigger value="update" className="flex items-center gap-2">
+            <TabsTrigger value="update" className="items-center gap-2">
               <Edit className="h-4 w-4" />
-              Update Package
+              Update <span className="hidden md:block" >Package</span>
             </TabsTrigger>
           </TabsList>
 

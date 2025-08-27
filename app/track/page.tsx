@@ -157,7 +157,7 @@ export default function TrackPage() {
                     <Label htmlFor="trackingId" className="text-xl font-bold mb-4 block text-primary">
                       🔍 Tracking ID
                     </Label>
-                    <div className="flex gap-4">
+                    <div className="flex flex-col md:flex-row gap-4">
                       <Input
                         id="trackingId"
                         value={trackingId}
@@ -324,7 +324,7 @@ export default function TrackPage() {
                     <ul className="space-y-1 text-sm text-muted-foreground">
                       <li>• Usually 5-10 characters long</li>
                       <li>• Mix of letters and numbers</li>
-                      <li>• Example: LA127N, XY789Z</li>
+                      <li>• Example: 4777493609518470-GXL4RJ</li>
                       <li>• Case sensitive</li>
                     </ul>
                   </div>

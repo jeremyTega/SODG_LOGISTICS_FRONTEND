@@ -7,6 +7,9 @@ export const metadata: Metadata = {
   title: 'v0 App',
   description: 'Created with v0',
   generator: 'v0.app',
+   icons: {
+    icon: '/sodg_logo.png',
+  },
 }
 
 export default function RootLayout({
