@@ -95,7 +95,192 @@ export default function HomePage() {
 
         <ServicesCarousel />
 
-      
+        <div className="relative">
+          <div className="flex animate-scroll space-x-8">
+            <div className="flex space-x-8 min-w-full">
+             
+              <div className="relative w-64 h-40 sm:w-72 sm:h-48 md:w-80 md:h-60 rounded-lg overflow-hidden shadow-lg flex-shrink-0">
+                <img
+                  src="/commercial-airplane-cargo-loading-at-airport.png"
+                  alt="Air freight services"
+                  className="w-full h-full object-cover"
+                />
+                <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-4">
+                  <h3 className="text-white font-semibold">Air Freight</h3>
+                </div>
+              </div>
+
+
+              <div className="relative w-64 h-40 sm:w-72 sm:h-48 md:w-80 md:h-60 rounded-lg overflow-hidden shadow-lg flex-shrink-0">
+                <img
+                  src="/delivery-truck-on-highway-with-packages.png"
+                  alt="Ground transportation"
+                  className="w-full h-full object-cover"
+                />
+                <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-4">
+                  <h3 className="text-white font-semibold">Ground Transport</h3>
+                </div>
+              </div>
+
+              <div className="relative w-64 h-40 sm:w-72 sm:h-48 md:w-80 md:h-60 rounded-lg overflow-hidden shadow-lg flex-shrink-0">
+                <img
+                  src="/cargo-ship-at-port-with-containers.png"
+                  alt="Ocean freight services"
+                  className="w-full h-full object-cover"
+                />
+                <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-4">
+                  <h3 className="text-white font-semibold">Ocean Freight</h3>
+                </div>
+              </div>
+
+              <div className="relative w-64 h-40 sm:w-72 sm:h-48 md:w-80 md:h-60 rounded-lg overflow-hidden shadow-lg flex-shrink-0">
+                <img
+                  src="/delivery-person-holding-packages-smiling.png"
+                  alt="Package delivery service"
+                  className="w-full h-full object-cover"
+                />
+                <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-4">
+                  <h3 className="text-white font-semibold">Express Delivery</h3>
+                </div>
+              </div>
+
+              <div className="relative w-64 h-40 sm:w-72 sm:h-48 md:w-80 md:h-60 rounded-lg overflow-hidden shadow-lg flex-shrink-0">
+                <img
+                  src="/freight-train-carrying-cargo-containers.png"
+                  alt="Rail freight services"
+                  className="w-full h-full object-cover"
+                />
+                <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-4">
+                  <h3 className="text-white font-semibold">Rail Transport</h3>
+                </div>
+              </div>
+
+              <div className="relative w-64 h-40 sm:w-72 sm:h-48 md:w-80 md:h-60 rounded-lg overflow-hidden shadow-lg flex-shrink-0">
+                <img
+                  src="/delivery-van-in-urban-setting.png"
+                  alt="Local delivery services"
+                  className="w-full h-full object-cover"
+                />
+                <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-4">
+                  <h3 className="text-white font-semibold">Local Delivery</h3>
+                </div>
+              </div>
+
+              <div className="relative w-64 h-40 sm:w-72 sm:h-48 md:w-80 md:h-60 rounded-lg overflow-hidden shadow-lg flex-shrink-0">
+                <img
+                  src="/motorcycle-courier-delivering-packages-in-city.png"
+                  alt="Fast courier services"
+                  className="w-full h-full object-cover"
+                />
+                <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-4">
+                  <h3 className="text-white font-semibold">Courier Services</h3>
+                </div>
+              </div>
+
+              <div className="relative w-64 h-40 sm:w-72 sm:h-48 md:w-80 md:h-60 rounded-lg overflow-hidden shadow-lg flex-shrink-0">
+                <img
+                  src="/warehouse-workers-handling-packages-and-boxes.png"
+                  alt="Warehouse and logistics"
+                  className="w-full h-full object-cover"
+                />
+                <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-4">
+                  <h3 className="text-white font-semibold">Warehousing</h3>
+                </div>
+              </div>
+            </div>
+
+            {/* Duplicate for seamless loop */}
+            <div className="flex space-x-8 min-w-full">
+              <div className="relative w-64 h-40 sm:w-72 sm:h-48 md:w-80 md:h-60 rounded-lg overflow-hidden shadow-lg flex-shrink-0">
+                <img
+                  src="/commercial-airplane-cargo-loading-at-airport.png"
+                  alt="Air freight services"
+                  className="w-full h-full object-cover"
+                />
+                <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-4">
+                  <h3 className="text-white font-semibold">Air Freight</h3>
+                </div>
+              </div>
+
+              <div className="relative w-64 h-40 sm:w-72 sm:h-48 md:w-80 md:h-60 rounded-lg overflow-hidden shadow-lg flex-shrink-0">
+                <img
+                  src="/delivery-truck-on-highway-with-packages.png"
+                  alt="Ground transportation"
+                  className="w-full h-full object-cover"
+                />
+                <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-4">
+                  <h3 className="text-white font-semibold">Ground Transport</h3>
+                </div>
+              </div>
+
+              <div className="relative w-64 h-40 sm:w-72 sm:h-48 md:w-80 md:h-60 rounded-lg overflow-hidden shadow-lg flex-shrink-0">
+                <img
+                  src="/cargo-ship-at-port-with-containers.png"
+                  alt="Ocean freight services"
+                  className="w-full h-full object-cover"
+                />
+                <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-4">
+                  <h3 className="text-white font-semibold">Ocean Freight</h3>
+                </div>
+              </div>
+
+              <div className="relative w-64 h-40 sm:w-72 sm:h-48 md:w-80 md:h-60 rounded-lg overflow-hidden shadow-lg flex-shrink-0">
+                <img
+                  src="/delivery-person-holding-packages-smiling.png"
+                  alt="Package delivery service"
+                  className="w-full h-full object-cover"
+                />
+                <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-4">
+                  <h3 className="text-white font-semibold">Express Delivery</h3>
+                </div>
+              </div>
+
+              <div className="relative w-64 h-40 sm:w-72 sm:h-48 md:w-80 md:h-60 rounded-lg overflow-hidden shadow-lg flex-shrink-0">
+                <img
+                  src="/freight-train-carrying-cargo-containers.png"
+                  alt="Rail freight services"
+                  className="w-full h-full object-cover"
+                />
+                <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-4">
+                  <h3 className="text-white font-semibold">Rail Transport</h3>
+                </div>
+              </div>
+
+              <div className="relative w-64 h-40 sm:w-72 sm:h-48 md:w-80 md:h-60 rounded-lg overflow-hidden shadow-lg flex-shrink-0">
+                <img
+                  src="/delivery-van-in-urban-setting.png"
+                  alt="Local delivery services"
+                  className="w-full h-full object-cover"
+                />
+                <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-4">
+                  <h3 className="text-white font-semibold">Local Delivery</h3>
+                </div>
+              </div>
+
+              <div className="relative w-64 h-40 sm:w-72 sm:h-48 md:w-80 md:h-60 rounded-lg overflow-hidden shadow-lg flex-shrink-0">
+                <img
+                  src="/motorcycle-courier-delivering-packages-in-city.png"
+                  alt="Fast courier services"
+                  className="w-full h-full object-cover"
+                />
+                <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-4">
+                  <h3 className="text-white font-semibold">Courier Services</h3>
+                </div>
+              </div>
+
+              <div className="relative w-64 h-40 sm:w-72 sm:h-48 md:w-80 md:h-60 rounded-lg overflow-hidden shadow-lg flex-shrink-0">
+                <img
+                  src="/warehouse-workers-handling-packages-and-boxes.png"
+                  alt="Warehouse and logistics"
+                  className="w-full h-full object-cover"
+                />
+                <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-4">
+                  <h3 className="text-white font-semibold">Warehousing</h3>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
       </section>
 
       {/* Services Section */}

@@ -11,6 +11,7 @@ import { Label } from "@/components/ui/label"
 import { Badge } from "@/components/ui/badge"
 import { Alert, AlertDescription } from "@/components/ui/alert"
 import { Loader2, Search, Package, MapPin, Calendar, Globe, CheckCircle, AlertCircle } from "lucide-react"
+import Image from "next/image"
 
 interface TrackingData {
   comment: string
@@ -162,7 +163,7 @@ export default function TrackPage() {
                         id="trackingId"
                         value={trackingId}
                         onChange={(e) => setTrackingId(e.target.value)}
-                        placeholder="Enter your tracking ID (e.g., LA127N)"
+                        placeholder="Enter your tracking ID (e.g., 2457965254165753-WD8B34)"
                         className="flex-1 h-16 text-xl border-4 border-primary/40 focus:border-primary font-semibold"
                         disabled={isLoading}
                       />
@@ -336,69 +337,75 @@ export default function TrackPage() {
       </section>
 
       {/* Footer */}
-      <footer className="bg-secondary text-secondary-foreground py-12">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid md:grid-cols-4 gap-8">
-            <div>
-              <div className="flex items-center space-x-2 mb-4">
-                <div className="bg-secondary-foreground text-secondary p-2 rounded-lg">
-                  <Globe className="h-6 w-6" />
-                </div>
-                <div>
-                  <h3 className="text-lg font-bold">SODG</h3>
-                  <p className="text-sm opacity-80">World Wide Logistics</p>
-                </div>
-              </div>
-              <p className="text-sm opacity-80">Your trusted partner for global shipping solutions since 2010.</p>
-            </div>
-
-            <div>
-              <h4 className="font-semibold mb-4">Services</h4>
-              <ul className="space-y-2 text-sm opacity-80">
-                <li>Air Freight</li>
-                <li>Ocean Freight</li>
-                <li>Ground Transport</li>
-                <li>Express Delivery</li>
-              </ul>
-            </div>
-
-            <div>
-              <h4 className="font-semibold mb-4">Company</h4>
-              <ul className="space-y-2 text-sm opacity-80">
-                <li>
-                  <a href="/about" className="hover:opacity-100">
-                    About Us
-                  </a>
-                </li>
-                <li>
-                  <a href="/contact" className="hover:opacity-100">
-                    Contact
-                  </a>
-                </li>
-                <li>
-                  <a href="/track" className="hover:opacity-100">
-                    Track Shipment
-                  </a>
-                </li>
-                <li>Careers</li>
-              </ul>
-            </div>
-
-            <div>
-              <h4 className="font-semibold mb-4">Contact Info</h4>
-              <ul className="space-y-2 text-sm opacity-80">
-                <li>📧 info@sodglogistics.com</li>
-                <li>📞 +1 (555) 123-4567</li>
-                <li>🌐 Available 24/7</li>
-              </ul>
-            </div>
+     {/* Footer */}
+<footer className="bg-secondary text-secondary-foreground py-12">
+  <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div className="grid md:grid-cols-4 gap-8">
+      <div>
+        <div className="flex items-center space-x-2 mb-4">
+          {/* Replace Globe with your sodg_logo */}
+          <div className="bg-secondary-foreground text-secondary p-2 rounded-lg">
+            <Image 
+              src="/sodg_logo.png" 
+              alt="SODG Logo" 
+              width={40} 
+              height={40} 
+              className="rounded-lg"
+            />
           </div>
-
-          <div className="border-t border-secondary-foreground/20 mt-8 pt-8 text-center text-sm opacity-80">
-            <p>&copy; 2024 SODG World Wide Logistics. All rights reserved.</p>
+          <div>
+            <h3 className="text-lg font-bold">SODG</h3>
+            <p className="text-sm opacity-80">World Wide Logistics</p>
           </div>
         </div>
-      </footer>
+        <p className="text-sm opacity-80">
+          Your trusted partner for global shipping solutions since 2010.
+        </p>
+      </div>
+      
+
+      <div>
+        <h4 className="font-semibold mb-4">Services</h4>
+        <ul className="space-y-2 text-sm opacity-80">
+          <li>Air Freight</li>
+          <li>Ocean Freight</li>
+          <li>Ground Transport</li>
+          <li>Express Delivery</li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 className="font-semibold mb-4">Company</h4>
+        <ul className="space-y-2 text-sm opacity-80">
+          <li>
+            <a href="/about" className="hover:opacity-100">About Us</a>
+          </li>
+          <li>
+            <a href="/contact" className="hover:opacity-100">Contact</a>
+          </li>
+          <li>
+            <a href="/track" className="hover:opacity-100">Track Shipment</a>
+          </li>
+          <li>Careers</li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 className="font-semibold mb-4">Contact Info</h4>
+        <ul className="space-y-2 text-sm opacity-80">
+          <li>📧 info@sodglogistics.com</li>
+          <li>📞 +1 (555) 123-4567</li>
+          <li>🌐 Available 24/7</li>
+        </ul>
+      </div>
+    </div>
+
+    <div className="border-t border-secondary-foreground/20 mt-8 pt-8 text-center text-sm opacity-80">
+      <p>&copy; 2024 SODG World Wide Logistics. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
     </div>
   )
 }

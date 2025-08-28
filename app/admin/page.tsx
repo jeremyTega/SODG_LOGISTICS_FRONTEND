@@ -312,7 +312,7 @@ export default function AdminDashboard() {
                     <Input
                       id="packageId"
                       type="text"
-                      placeholder="Enter package ID (e.g., LA127N)"
+                      placeholder="Enter package ID (e.g.2457965254165753-WD8B34)"
                       value={updateData.id}
                       onChange={(e) => setUpdateData({ ...updateData, id: e.target.value })}
                       className="w-full h-12 text-lg font-mono border-2 border-gray-300 focus:border-amber-500 focus:ring-2 focus:ring-amber-200"
