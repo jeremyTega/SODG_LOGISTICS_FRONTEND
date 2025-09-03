@@ -35,6 +35,7 @@ export default function AdminDashboard() {
 	});
 	const [updateLoading, setUpdateLoading] = useState(false);
 	const [updateMessage, setUpdateMessage] = useState('');
+	const [deletingId, setDeletingId] = useState<string | null>(null);
 
 	// View Packages State
 	const [packages, setPackages] = useState<
@@ -163,14 +164,9 @@ export default function AdminDashboard() {
 		fetchAllPackages();
 	}, []);
 
-	const handleDelete = async (id: string) => {
+	const handleDelete = async (trackingId: string) => {
 		try {
-			// Confirm with user before deleting
-			const confirmed = window.confirm(
-				'Are you sure you want to delete this package?'
-			);
-			if (!confirmed) return;
-
+			setDeletingId(trackingId);
 			const res = await fetch(
 				`https://sodg-logistics.onrender.com/deletePackage`,
 				{
@@ -178,9 +174,10 @@ export default function AdminDashboard() {
 					headers: {
 						'Content-Type': 'application/json',
 					},
-					body: JSON.stringify({ id }),
+					body: JSON.stringify({ trackingId }), // ✅ fixed key
 				}
 			);
+
 			if (!res.ok) {
 				throw new Error('Failed to delete package');
 			}
@@ -188,23 +185,21 @@ export default function AdminDashboard() {
 			const data = await res.json();
 			console.log('Deleted:', data);
 
-			// Option 1: Refresh the page
-			window.location.reload();
+			// Option 1: Refresh page
+			// window.location.reload();
 
-			// Option 2: If you already manage state, filter out deleted package:
-			// setPackages((prev) => prev.filter((pkg) => pkg._id !== id));
+			// Option 2: If using state, update it directly
+			setPackages((prev) =>
+				prev.filter((pkg) => pkg.trackingId !== trackingId)
+			);
 		} catch (error) {
 			console.error('Error deleting package:', error);
-			if (error instanceof Error) {
-				console.log('error mesa', error);
-			} else {
-				console.log('error mesa', error);
-			}
-			console.log(
-				'Error details:',
-				error instanceof Error ? error.message : error
-			);
 			alert('Something went wrong. Please try again.');
+		} finally {
+			console.log('ok');
+			console.log(trackingId);
+			console.log(deletingId);
+			setDeletingId(null);
 		}
 	};
 
@@ -294,38 +289,42 @@ export default function AdminDashboard() {
 												key={index}
 												className="border rounded-lg p-4 bg-white shadow-sm hover:shadow-md transition-shadow"
 											>
-												<div className="flex sm:flex-row justify-between items-start sm:items-center gap-4 flex-wrap">
-													{/* Package Info */}
-													<div>
-														<h3 className="font-semibold text-lg text-gray-900">
-															{pkg.name}
-														</h3>
-														<p className="text-sm text-gray-600">
-															Package Name
-														</p>
-													</div>
-
-													{/* Tracking ID + Delete Icon */}
-													<div className="flex  sm:flex-row items-start sm:items-center gap-3 sm:text-right  sm:w-auto sm:justify-end">
+												{deletingId === pkg.trackingId ? (
+													<span className="text-gray-500">Deleting...</span> // spinner placeholder
+												) : (
+													<div className="flex sm:flex-row justify-between items-start sm:items-center gap-4 flex-wrap">
+														{/* Package Info */}
 														<div>
-															<p className="font-mono text-lg text-cyan-600 font-semibold">
-																{pkg.trackingId}
-															</p>
+															<h3 className="font-semibold text-lg text-gray-900">
+																{pkg.name}
+															</h3>
 															<p className="text-sm text-gray-600">
-																Tracking ID
+																Package Name
 															</p>
 														</div>
-														<button
-															onClick={() => handleDelete(pkg.trackingId)}
-															className="p-2 rounded-full bg-red-50 text-red-600 hover:bg-red-100 
+
+														{/* Tracking ID + Delete Icon */}
+														<div className="flex  sm:flex-row items-start sm:items-center gap-3 sm:text-right  sm:w-auto sm:justify-end">
+															<div>
+																<p className="font-mono text-lg text-cyan-600 font-semibold">
+																	{pkg.trackingId}
+																</p>
+																<p className="text-sm text-gray-600">
+																	Tracking ID
+																</p>
+															</div>
+															<button
+																onClick={() => handleDelete(pkg.trackingId)}
+																className="p-2 rounded-full bg-red-50 text-red-600 hover:bg-red-100 
                        focus:outline-none focus:ring-2 focus:ring-red-400 
                        transition-all duration-200"
-															aria-label="Delete package"
-														>
-															<Trash2 size={18} />
-														</button>
+																aria-label="Delete package"
+															>
+																<Trash2 size={18} />
+															</button>
+														</div>
 													</div>
-												</div>
+												)}
 											</div>
 										))}
 									</div>
