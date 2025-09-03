@@ -402,7 +402,7 @@ export default function ContactPage() {
 							</ul>
 						</div>
 
-						<div>
+						{/* <div>
 							<h4 className="font-semibold mb-4">Contact Info</h4>
 							<ul className="space-y-2 text-sm opacity-80">
 								<li>
@@ -414,7 +414,28 @@ export default function ContactPage() {
 								<li>📞 +1 (747) 253-2218</li>
 								<li>🌐 Available 24/7</li>
 							</ul>
-						</div>
+						</div> */}
+						 <div>
+              <h4 className="font-semibold mb-4">Contact Info</h4>
+              <ul className="space-y-2 text-sm opacity-80">
+                <li>
+                  📧{" "}
+                  <a href="mailto:sodglogistics@gmail.com">sodglogistics@gmail.com</a>
+                </li>
+                <li>
+                  📞{" "}
+                  <a
+                    href="https://wa.me/17472532218"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-blue-500 hover:underline"
+                  >
+                    +1 (747) 253-2218
+                  </a>
+                </li>
+                <li>🌐 Available 24/7</li>
+              </ul>
+            </div>
 					</div>
 
 					<div className="border-t border-secondary-foreground/20 mt-8 pt-8 text-center text-sm opacity-80">

@@ -115,7 +115,7 @@ export default function AdminDashboard() {
           date: "",
           time: "",
         })
-        await fetchAllPackages() // Refresh packages after update
+        await fetchAllPackages() 
       } else {
         setUpdateMessage(data.error || "Failed to update package")
       }
