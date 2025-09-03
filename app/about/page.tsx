@@ -335,7 +335,7 @@ export default function AboutPage() {
 						<div>
 							<div className="flex items-center space-x-2 mb-4">
 								<div className="bg-secondary-foreground text-secondary p-2 rounded-lg">
-									<Globe className="h-6 w-6" />
+									{/* <Globe className="h-6 w-6" /> */}
 								</div>
 								<div>
 									<h3 className="text-lg font-bold">SODG</h3>
@@ -379,14 +379,35 @@ export default function AboutPage() {
 							</ul>
 						</div>
 
-						<div>
+						{/* <div>
 							<h4 className="font-semibold mb-4">Contact Info</h4>
 							<ul className="space-y-2 text-sm opacity-80">
 								<li>📧 info@sodglogistics.com</li>
 								<li>📞 +1 (747) 253-2218</li>
 								<li>🌐 Available 24/7</li>
 							</ul>
-						</div>
+						</div> */}
+						 <div>
+              <h4 className="font-semibold mb-4">Contact Info</h4>
+              <ul className="space-y-2 text-sm opacity-80">
+                <li>
+                  📧{" "}
+                  <a href="mailto:sodglogistics@gmail.com">sodglogistics@gmail.com</a>
+                </li>
+                <li>
+                  📞{" "}
+                  <a
+                    href="https://wa.me/17472532218"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-blue-500 hover:underline"
+                  >
+                    +1 (747) 253-2218
+                  </a>
+                </li>
+                <li>🌐 Available 24/7</li>
+              </ul>
+            </div>
 					</div>
 
 					<div className="border-t border-secondary-foreground/20 mt-8 pt-8 text-center text-sm opacity-80">
