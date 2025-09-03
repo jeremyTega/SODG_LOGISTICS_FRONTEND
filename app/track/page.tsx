@@ -313,7 +313,7 @@ export default function TrackPage() {
 							<Card className="bg-muted">
 								<CardHeader>
 									<CardTitle className="flex items-center space-x-2">
-										<Globe className="h-5 w-5" />
+										{/* <Globe className="h-5 w-5" /> */}
 										<span>Package Status Summary</span>
 									</CardTitle>
 								</CardHeader>

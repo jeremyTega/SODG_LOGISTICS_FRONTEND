@@ -356,7 +356,7 @@ export default function HomePage() {
             <div>
               <div className="flex items-center space-x-2 mb-4">
                 <div className="bg-secondary-foreground text-secondary p-2 rounded-lg">
-                  <Globe className="h-6 w-6" />
+                  {/* <Globe className="h-6 w-6" /> */}
                 </div>
                 <div>
                   <h3 className="text-lg font-bold">SODG</h3>
