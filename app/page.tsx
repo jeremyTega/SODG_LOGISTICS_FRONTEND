@@ -1,7 +1,8 @@
 "use client";
 
 import React from "react";
-import * as NavigationModule from "@/components/navigation";
+// import * as NavigationModule from "@/components/navigation";
+import { Navigation as NavigationModule } from '@/components/navigation'
 const Navigation =
   (NavigationModule as any).default ??
   (NavigationModule as any).Navigation ??
@@ -138,7 +139,9 @@ export default function HomePage() {
       <section className="py-16 lg:py-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4">Our Services</h2>
+            <h2 className="text-3xl md:text-4xl font-bold mb-4">
+              Our Services
+            </h2>
             <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
               Comprehensive logistics solutions tailored to your shipping needs
             </p>
@@ -240,7 +243,9 @@ export default function HomePage() {
       <section className="py-16 lg:py-24 bg-muted">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4">Why Choose SODG?</h2>
+            <h2 className="text-3xl md:text-4xl font-bold mb-4">
+              Why Choose SODG?
+            </h2>
             <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
               Over a decade of excellence in global logistics
             </p>
@@ -252,7 +257,9 @@ export default function HomePage() {
                 <Globe className="h-8 w-8" />
               </div>
               <h3 className="text-xl font-semibold mb-2">200+ Countries</h3>
-              <p className="text-muted-foreground">Worldwide coverage with local expertise</p>
+              <p className="text-muted-foreground">
+                Worldwide coverage with local expertise
+              </p>
             </div>
 
             <div className="text-center">
@@ -260,7 +267,9 @@ export default function HomePage() {
                 <Clock className="h-8 w-8" />
               </div>
               <h3 className="text-xl font-semibold mb-2">24/7 Support</h3>
-              <p className="text-muted-foreground">Round-the-clock customer service</p>
+              <p className="text-muted-foreground">
+                Round-the-clock customer service
+              </p>
             </div>
 
             <div className="text-center">
@@ -268,7 +277,9 @@ export default function HomePage() {
                 <Shield className="h-8 w-8" />
               </div>
               <h3 className="text-xl font-semibold mb-2">Secure & Insured</h3>
-              <p className="text-muted-foreground">Full insurance coverage for peace of mind</p>
+              <p className="text-muted-foreground">
+                Full insurance coverage for peace of mind
+              </p>
             </div>
 
             <div className="text-center">
@@ -276,7 +287,9 @@ export default function HomePage() {
                 <Package className="h-8 w-8" />
               </div>
               <h3 className="text-xl font-semibold mb-2">Real-time Tracking</h3>
-              <p className="text-muted-foreground">Monitor your shipment every step of the way</p>
+              <p className="text-muted-foreground">
+                Monitor your shipment every step of the way
+              </p>
             </div>
           </div>
         </div>
@@ -286,7 +299,9 @@ export default function HomePage() {
       <section className="py-16 lg:py-24 bg-muted">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4">See Our Operations</h2>
+            <h2 className="text-3xl md:text-4xl font-bold mb-4">
+              See Our Operations
+            </h2>
             <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
               How we handle your packages with care and precision
             </p>
@@ -300,8 +315,12 @@ export default function HomePage() {
                 className="w-full h-full object-cover"
               />
               <div className="absolute bottom-4 left-4 right-4">
-                <h3 className="text-white font-semibold text-lg">Warehouse Operations</h3>
-                <p className="text-white/80 text-sm">We process thousands of packages daily with precision</p>
+                <h3 className="text-white font-semibold text-lg">
+                  Warehouse Operations
+                </h3>
+                <p className="text-white/80 text-sm">
+                  We process thousands of packages daily with precision
+                </p>
               </div>
             </div>
 
@@ -312,8 +331,12 @@ export default function HomePage() {
                 className="w-full h-full object-cover"
               />
               <div className="absolute bottom-4 left-4 right-4">
-                <h3 className="text-white font-semibold text-lg">Global Network</h3>
-                <p className="text-white/80 text-sm">Our worldwide logistics network spans 200+ countries</p>
+                <h3 className="text-white font-semibold text-lg">
+                  Global Network
+                </h3>
+                <p className="text-white/80 text-sm">
+                  Our worldwide logistics network spans 200+ countries
+                </p>
               </div>
             </div>
           </div>
@@ -323,13 +346,20 @@ export default function HomePage() {
       {/* CTA */}
       <section className="py-16 lg:py-24 bg-primary text-primary-foreground">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-3xl md:text-4xl font-bold mb-4">Ready to Ship Worldwide?</h2>
+          <h2 className="text-3xl md:text-4xl font-bold mb-4">
+            Ready to Ship Worldwide?
+          </h2>
           <p className="text-xl mb-8 opacity-90">
-            Get started with SODG World Wide Logistics today and experience the difference
+            Get started with SODG World Wide Logistics today and experience the
+            difference
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link href="/track">
-              <Button size="lg" variant="secondary" className="flex items-center space-x-2">
+              <Button
+                size="lg"
+                variant="secondary"
+                className="flex items-center space-x-2"
+              >
                 <Truck className="h-5 w-5" />
                 <span>Track Shipment</span>
                 <ArrowRight className="h-4 w-4" />
@@ -363,7 +393,9 @@ export default function HomePage() {
                   <p className="text-sm opacity-80">World Wide Logistics</p>
                 </div>
               </div>
-              <p className="text-sm opacity-80">Your trusted partner for global shipping solutions since 2010.</p>
+              <p className="text-sm opacity-80">
+                Your trusted partner for global shipping solutions since 2010.
+              </p>
             </div>
 
             <div>
@@ -380,13 +412,19 @@ export default function HomePage() {
               <h4 className="font-semibold mb-4">Company</h4>
               <ul className="space-y-2 text-sm opacity-80">
                 <li>
-                  <Link href="/about" className="hover:opacity-100">About Us</Link>
+                  <Link href="/about" className="hover:opacity-100">
+                    About Us
+                  </Link>
                 </li>
                 <li>
-                  <Link href="/contact" className="hover:opacity-100">Contact</Link>
+                  <Link href="/contact" className="hover:opacity-100">
+                    Contact
+                  </Link>
                 </li>
                 <li>
-                  <Link href="/track" className="hover:opacity-100">Track Shipment</Link>
+                  <Link href="/track" className="hover:opacity-100">
+                    Track Shipment
+                  </Link>
                 </li>
                 <li>Careers</li>
               </ul>
@@ -397,7 +435,9 @@ export default function HomePage() {
               <ul className="space-y-2 text-sm opacity-80">
                 <li>
                   📧{" "}
-                  <a href="mailto:sodglogistics@gmail.com">sodglogistics@gmail.com</a>
+                  <a href="mailto:sodglogistics@gmail.com">
+                    sodglogistics@gmail.com
+                  </a>
                 </li>
                 <li>
                   📞{" "}
@@ -407,7 +447,7 @@ export default function HomePage() {
                     rel="noopener noreferrer"
                     className="text-blue-500 hover:underline"
                   >
-                    +1 (747) 253-2218
+                    +1 (424)- 541 - 8471
                   </a>
                 </li>
                 <li>🌐 Available 24/7</li>
