@@ -2,7 +2,7 @@
 
 import React from "react";
 // import * as NavigationModule from "@/components/navigation";
-import { Navigation as NavigationModule } from '@/components/navigation'
+import { Navigation as NavigationModule } from "@/components/navigation";
 const Navigation =
   (NavigationModule as any).default ??
   (NavigationModule as any).Navigation ??
@@ -442,12 +442,12 @@ export default function HomePage() {
                 <li>
                   📞{" "}
                   <a
-                    href="https://wa.me/17472532218"
+                    href="https://wa.me/message/2GZR7TQILK5UA1"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-blue-500 hover:underline"
                   >
-                    +1 (424)- 541 - 8471
+                    (424)- 541 - 8471
                   </a>
                 </li>
                 <li>🌐 Available 24/7</li>

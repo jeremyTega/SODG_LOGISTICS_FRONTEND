@@ -135,9 +135,7 @@ export default function ContactPage() {
                 <CardDescription>Speak directly with our team</CardDescription>
               </CardHeader>
               <CardContent>
-                <p className="font-semibold text-lg mb-2">
-                  +1 (424)- 541 - 8471
-                </p>
+                <p className="font-semibold text-lg mb-2">(424)- 541 - 8471</p>
                 <p className="text-sm text-muted-foreground">Available 24/7</p>
               </CardContent>
             </Card>
@@ -248,7 +246,7 @@ export default function ContactPage() {
                       onChange={(e) =>
                         handleInputChange("phone", e.target.value)
                       }
-                      placeholder="+1 (424)- 541 - 8471"
+                      placeholder=" (424)- 541 - 8471"
                     />
                   </div>
                   <div>
@@ -342,7 +340,7 @@ export default function ContactPage() {
               className="inline-flex items-center justify-center px-6 py-3 bg-secondary text-secondary-foreground rounded-lg font-medium hover:bg-secondary/90 transition-colors"
             >
               <Phone className="h-5 w-5 mr-2" />
-              Emergency Hotline: +1 (424)- 541 - 8471
+              Emergency Hotline: (424)- 541 - 8471
             </a>
             <a
               href="/track"
@@ -414,7 +412,7 @@ export default function ContactPage() {
 										sodglogistics@gmail.com
 									</a>
 								</li>
-								<li>📞 +1 (424)- 541 - 8471</li>
+								<li>📞  (424)- 541 - 8471</li>
 								<li>🌐 Available 24/7</li>
 							</ul>
 						</div> */}
@@ -430,12 +428,12 @@ export default function ContactPage() {
                 <li>
                   📞{" "}
                   <a
-                    href="https://wa.me/17472532218"
+                    href="https://wa.me/message/2GZR7TQILK5UA1"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-blue-500 hover:underline"
                   >
-                    +1 (424)- 541 - 8471
+                    (424)- 541 - 8471
                   </a>
                 </li>
                 <li>🌐 Available 24/7</li>

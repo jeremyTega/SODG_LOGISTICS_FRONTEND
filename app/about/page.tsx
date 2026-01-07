@@ -383,7 +383,7 @@ export default function AboutPage() {
 							<h4 className="font-semibold mb-4">Contact Info</h4>
 							<ul className="space-y-2 text-sm opacity-80">
 								<li>📧 info@sodglogistics.com</li>
-								<li>📞 +1 (424)- 541 - 8471</li>
+								<li>📞  (424)- 541 - 8471</li>
 								<li>🌐 Available 24/7</li>
 							</ul>
 						</div> */}
@@ -399,12 +399,12 @@ export default function AboutPage() {
                 <li>
                   📞{" "}
                   <a
-                    href="https://wa.me/17472532218"
+                    href="https://wa.me/message/2GZR7TQILK5UA1"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-blue-500 hover:underline"
                   >
-                    +1 (424)- 541 - 8471
+                    (424)- 541 - 8471
                   </a>
                 </li>
                 <li>🌐 Available 24/7</li>
