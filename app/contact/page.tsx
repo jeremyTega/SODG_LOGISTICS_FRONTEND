@@ -32,7 +32,11 @@ import {
   MessageSquare,
   Headphones,
   CheckCircle,
+  Loader2,
 } from "lucide-react";
+
+// 👇 Change this to your hosted URL when you deploy
+const API_URL = "https://sodg-logistics.onrender.com/sendMessage";
 
 export default function ContactPage() {
   const [formData, setFormData] = useState({
@@ -46,19 +50,48 @@ export default function ContactPage() {
   });
 
   const [showSuccess, setShowSuccess] = useState(false);
+  const [isLoading, setIsLoading] = useState(false);
+  const [error, setError] = useState<string | null>(null);
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    setError(null);
 
     if (
-      formData.name &&
-      formData.email &&
-      formData.subject &&
-      formData.message &&
-      formData.inquiryType
+      !formData.name ||
+      !formData.email ||
+      !formData.subject ||
+      !formData.message ||
+      !formData.inquiryType
     ) {
-      console.log("Form submitted:", formData);
+      setError("Please fill in all required fields.");
+      return;
+    }
 
+    setIsLoading(true);
+
+    try {
+      const res = await fetch(API_URL, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          fullName: formData.name,
+          email: formData.email,
+          phone: formData.phone,
+          company: formData.company,
+          inquiryType: formData.inquiryType,
+          subject: formData.subject,
+          message: formData.message,
+        }),
+      });
+
+      const data = await res.json();
+
+      if (!res.ok) {
+        throw new Error(data.error || "Something went wrong. Please try again.");
+      }
+
+      // Success
       setShowSuccess(true);
       setFormData({
         name: "",
@@ -70,7 +103,11 @@ export default function ContactPage() {
         inquiryType: "",
       });
 
-      setTimeout(() => setShowSuccess(false), 3000);
+      setTimeout(() => setShowSuccess(false), 4000);
+    } catch (err: any) {
+      setError(err.message || "Failed to send message. Please try again.");
+    } finally {
+      setIsLoading(false);
     }
   };
 
@@ -311,12 +348,29 @@ export default function ContactPage() {
                   />
                 </div>
 
+                {/* Error message */}
+                {error && (
+                  <p className="text-sm text-red-500 bg-red-50 border border-red-200 rounded-md px-4 py-3">
+                    {error}
+                  </p>
+                )}
+
                 <Button
                   type="submit"
-                  className="w-full flex items-center space-x-2"
+                  className="w-full flex items-center justify-center space-x-2"
+                  disabled={isLoading}
                 >
-                  <Send className="h-4 w-4" />
-                  <span>Send Message</span>
+                  {isLoading ? (
+                    <>
+                      <Loader2 className="h-4 w-4 animate-spin" />
+                      <span>Sending...</span>
+                    </>
+                  ) : (
+                    <>
+                      <Send className="h-4 w-4" />
+                      <span>Send Message</span>
+                    </>
+                  )}
                 </Button>
               </form>
             </CardContent>
@@ -403,19 +457,6 @@ export default function ContactPage() {
               </ul>
             </div>
 
-            {/* <div>
-							<h4 className="font-semibold mb-4">Contact Info</h4>
-							<ul className="space-y-2 text-sm opacity-80">
-								<li>
-									📧{' '}
-									<a href="mailto:sodglogistics@gmail.com">
-										sodglogistics@gmail.com
-									</a>
-								</li>
-								<li>📞  (424)- 541 - 8471</li>
-								<li>🌐 Available 24/7</li>
-							</ul>
-						</div> */}
             <div>
               <h4 className="font-semibold mb-4">Contact Info</h4>
               <ul className="space-y-2 text-sm opacity-80">
